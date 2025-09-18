@@ -1,0 +1,8 @@
+STORE
+the state of your redux application lives in an object callled STORE
+ACTION
+action is an javascript object carrying information about the type of change to the state and any 
+
+
+
+
